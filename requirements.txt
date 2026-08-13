@@ -1,0 +1,9 @@
+streamlit
+google-genai
+python-dotenv
+supabase
+PyPDF2
+pandas
+matplotlib
+reportlab
+Pillow
